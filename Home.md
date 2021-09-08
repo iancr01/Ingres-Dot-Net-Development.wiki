@@ -27,29 +27,29 @@ The Ingres .NET Data Provider is a standalone assembly. Requests from the Ingres
 ### .NET Data Provider Classes
 
 The data provider provides the following classes
-Function 	Description
-IngresCommand 	SQL command or a database procedure that executes against an Ingres or Enterprise Access database
-IngresCommandBuilder 	automatically generates INSERT, DELETE, and UPDATE commands into an IngresDataAdapter object for a simple single-table SELECT query
-IngresConnection 	represents an open connection to an Ingres database
-IngresConnectionStringBuilder 	provides a series of properties and methods to create syntactically correct connection string and to parse and rebuild existing connection strings
-IngresDataReader 	provides a means of reading a forward-only stream of rows from a result-set created by a SELECT query or a row-producing database procedure
-IngresDataAdapter 	represents a set of SQL statements and a database connection that are used to fill a DataSet and, optionally, update the Ingres database
-IngresError 	represents error or warning information returned by the Ingres database
-IngresErrorCollection 	represents a collection of the IngresError objects returned by the Ingres database
-IngresException 	represents the exception that is thrown when error information is returned by the Ingres database
-IngresFactory 	helps generates many of the other Ingres classes in an interoperable data provider model. For each Ingres class that the factory wants to construct, simply call the Ingres constructor for that class and return the object instance.
-IngresInfoMessageEventArgs 	provides the information on warnings from the database to the delegate method that handles the InfoMessage event
-IngresInfoMessageEventHandler 	represents the delegate method that handles the InfoMessage event.
-IngresMetaDataCollectionNames 	presents information on metadata, such as tables, views, and columns
-IngresParameter 	represents a parameter for an IngresCommand for each question mark (?) placeholder in the command and, optionally, its mapping to a DataSet column
-IngresParameterCollection 	represents a collection of all parameters for an IngresCommand object and their mapping to a DataSet object
-IngresPermission 	provides additional information that a user has a security level sufficient to access the Ingres database. At present, the class is not used by the Ingres .NET Data Provider.
-IngresRowUpdatedEventArgs 	provides the information for the RowUpdated event of an IngresDataAdapter
-IngresRowUpdatedEventHandler 	represents a delegate method that handles the RowUpdated event of an IngresDataAdapter
-IngresRowUpdatingEventArgs 	provides the information for the RowUpdating event of an IngresDataAdapter
-IngresRowUpdatingEventHandler 	represents a delegate method that handles the RowUpdating event of an IngresDataAdapter
-IngresTransaction 	represents a local, non-distributed database transaction. Each connection is associated with a transaction. This object allows manual commit or rollback control over the pending local transaction
-
+| Function | Description |
+| -- | -- |
+| IngresCommand | SQL command or a database procedure that executes against an Ingres or Enterprise Access database |
+| IngresCommandBuilder | automatically generates INSERT, DELETE, and UPDATE commands into an IngresDataAdapter object for a simple single-table SELECT query |
+| IngresConnection | represents an open connection to an Ingres database |
+| IngresConnectionStringBuilder | provides a series of properties and methods to create syntactically correct connection string and to parse and rebuild existing connection strings |
+| IngresDataReader | provides a means of reading a forward-only stream of rows from a result-set created by a SELECT query or a row-producing database procedure |
+| IngresDataAdapter | represents a set of SQL statements and a database connection that are used to fill a DataSet and, optionally, update the Ingres database |
+| IngresError | represents error or warning information returned by the Ingres database |
+| IngresErrorCollection | represents a collection of the IngresError objects returned by the Ingres database |
+| IngresException | represents the exception that is thrown when error information is returned by the Ingres database |
+| IngresFactory | helps generates many of the other Ingres classes in an interoperable data provider model. For each Ingres class that the factory wants to construct, simply call the Ingres constructor for that class and return the object instance. |
+| IngresInfoMessageEventArgs | provides the information on warnings from the database to the delegate method that handles the InfoMessage event |
+| IngresInfoMessageEventHandler | represents the delegate method that handles the InfoMessage event. |
+| IngresMetaDataCollectionNames | presents information on metadata, such as tables, views, and columns |
+| IngresParameter | represents a parameter for an IngresCommand for each question mark (?) placeholder in the command and, optionally, its mapping to a DataSet column |
+| IngresParameterCollection | represents a collection of all parameters for an IngresCommand object and their mapping to a DataSet object |
+| IngresPermission | provides additional information that a user has a security level sufficient to access the Ingres database. At present, the class is not used by the Ingres .NET Data Provider. |
+| IngresRowUpdatedEventArgs | provides the information for the RowUpdated event of an IngresDataAdapter |
+| IngresRowUpdatedEventHandler | represents a delegate method that handles the RowUpdated event of an IngresDataAdapter |
+| IngresRowUpdatingEventArgs | provides the information for the RowUpdating event of an IngresDataAdapter |
+| IngresRowUpdatingEventHandler | represents a delegate method that handles the RowUpdating event of an IngresDataAdapter |
+| IngresTransaction | represents a local, non-distributed database transaction. Each connection is associated with a transaction. This object allows manual commit or rollback control over the pending local transaction |
 ## Specifications
 
 * Data Access Messaging Protocol Specification 
