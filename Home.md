@@ -2,33 +2,6 @@
 
 This page will provide you with both the latest news on the Ingres .NET Data Provider as well as everything you need to learn about .NET Data Provider and become proficient in using it to build Ingres applications.
 
-## Contents
-```
-1 [Overview][## Overview]
- 2 Source Code
- 3 Architecture
-        3.1 .NET Configurations
-        3.2 .NET Data Provider Classes
-    4 Specifications
-    5 Ingres .NET Data Provider Feature Availability
-        5.1 Ingres .NET Data Provider Versions
-        5.2 Features Available in Ingres .NET Data Provider 2.1.1020.63
-        5.3 Features Available in Ingres .NET Data Provider 2.1.1010.x
-        5.4 Features Available in Ingres .NET Data Provider 2.1.1000.x
-        5.5 Features Available in Ingres .NET Data Provider 2.1.930.24
-        5.6 Features Available in Ingres .NET Data Provider 2.1.920.15
-        5.7 Features Available in Ingres .NET Data Provider 2.0.0.4
-    6 On-Line Documentation
-    7 Articles
-    8 Examples
-        8.1 Demo Applications
-        8.2 Connections
-        8.3 Executing Queries
-        8.4 DataSet
-        8.5 IngresStoredProcedures
-    9 Presentations
-    10 Open Source Notes
-```
 ## Overview
 
 The Ingres .NET Data Provider offers a series of .NET types to describe the user’s data, .NET provider classes to manipulate the data, and connection pooling to efficiently manage data connections. The design and naming conventions of the Ingres .NET Data Provider’s data types, classes, properties, and methods follow the same pattern as the Microsoft .NET Data Providers. Consequently, developers who are familiar with the Microsoft providers can easily develop or convert existing code from Microsoft databases to Ingres databases.
