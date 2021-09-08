@@ -112,8 +112,6 @@ The following feature(s) became available with the Ingres .NET Data Provider 2.1
 | Connection string Identifier_Delimiter = Bracket support | 2.1.1010.43 | No | No | GA - 10.1 | Project Page |
 | Visual Studio 2010 Support | 2.1.1010.39 | No | No | GA - 10.1, Community Preview, 10.1 b106 & later | The Ingres .NET Data Provider supports an integration with Visual Studio in the VS design experience of connections, data sources, toolbox items, query designers, and wizards. This capability needs to be declared to VS through certain registry entries. An installer change adds the registry entries for VS2010 (10.0). |
 
-supports an integration with Visual Studio in the VS design experience of connections, data sources, toolbox items, query designers, and wizards. This capability needs to be declared to VS through certain registry entries. An installer change adds the registry entries for VS2010 (10.0).
-
 
 ### Features Available in Ingres .NET Data Provider 2.1.1000.x
 
