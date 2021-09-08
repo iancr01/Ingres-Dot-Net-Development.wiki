@@ -85,15 +85,16 @@ The Ingres .NET Data Provider continues to move forward with .NET specific featu
 ### Features Available in Ingres .NET Data Provider 2.1.1020.63
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.1.1020.63. This version was released on ESD.
-Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
-Microsoft Visual Studio 2013 integrated design support (SIR 129243) 	2.1.1020.63 	No 	No 	GA	None
-Secure RSA/AES data traffic encryption support (SIR 129152) 	2.1.1020.62 	Yes, if RSA/AES needed 	Yes, if RSA/AES needed 	GA	Project Page
-TCP KEEPALIVE set on sockets opened by the data provider (SIR 128587) 	2.1.1020.61 	No 	No 	GA	None
-BlankDate=user-defined-datetime in the IngresConnection's ConnectionString (SIR 127471) 	2.1.1020.60 	No 	No 	GA	Project Page
-Incorrect .NET Decimal data if CurrentCulture has NumberDecimalSeparator of comma rather than period (Bug 127333) 	2.1.1020.59 	No 	No 	GA	None
-Performance improvement in the use of Warning/Info messages (Bug 127316) 	2.1.1020.58 	No 	No 	GA	None
-Performance improvement in the use of parameters (Bug 127264) 	2.1.1020.57 	No 	No 	GA 	None
-Database procedure INOUT and OUT Ingresdate parameter data returned incorrectly as DateTime values with UTC timezone rather than local timezone (Bug 127051) 	2.1.1020.56 	No 	No 	GA	None
+| Feature/Bug | Ingres Data Provider Version | Requires Updated DAS, Minimum DAS Version | Requires Updated Ingres DBMS Version, Minimum DBMS Version | Status | More Information |
+| -- | -- | -- | -- | -- | -- |
+| Microsoft Visual Studio 2013 integrated design support (SIR 129243) | 2.1.1020.63 | No | No | GA | None |
+| Secure RSA/AES data traffic encryption support (SIR 129152) | 2.1.1020.62 | Yes, if RSA/AES needed | Yes, if RSA/AES needed | GA | Project Page  |
+| TCP KEEPALIVE set on sockets opened by the data provider (SIR 128587) | 2.1.1020.61 | No | No | GA | None |
+| BlankDate=user-defined-datetime in the IngresConnection's ConnectionString (SIR 127471) | 2.1.1020.60 | No | No | GA | Project Page  |
+| Incorrect .NET Decimal data if CurrentCulture has NumberDecimalSeparator of comma rather than period (Bug 127333) | 2.1.1020.59 | No | No | GA | None |
+| Performance improvement in the use of Warning/Info messages (Bug 127316) | 2.1.1020.58 | No | No | GA | None |
+| Performance improvement in the use of parameters (Bug 127264) | 2.1.1020.57 | No | No | GA | None |
+| Database procedure INOUT and OUT Ingresdate parameter data returned incorrectly as DateTime values with UTC timezone rather than local timezone (Bug 127051) | 2.1.1020.56 | No | No | GA | None |
 
 
 ### Features Available in Ingres .NET Data Provider 2.1.1010.x
