@@ -59,14 +59,15 @@ IngresTransaction 	represents a local, non-distributed database transaction. Eac
 ### Ingres .NET Data Provider Versions
 
 The following table provides the list of Ingres .Net Data Provider versions. Additional information about the data provider can be found in the Ingres Connectivity Guide for the corresponding Ingres DBMS version.
-Driver Version 	.NET Assembly Name 	.NET Assembly Version 	.NET Framework Supported 	Ingres DBMS Version Released With 	Visual Studio Integration 	Platform 	Status
-2.1.1020.x 	Ingres.Client 	2.1 	2.0, 3.0, 3.5, and 4.0 	Ingres 10.2 	2005, 2008, 2010, 2012, 2013 	Windows 	Recommended, 2.1.1020.63 is the current GA version posted on ESD
-2.1.1010.x 	Ingres.Client 	2.1 	2.0, 3.0, 3.5, and 4.0 	Ingres 10.1 	2005, 2008, 2010 	Windows 	Recommended, 2.1.1010.59 is the GA version included with Ingres 10.1
-2.1.1000.x 	Ingres.Client 	2.1 	2.0, 3.0, 3.5, and 4.0 	Ingres 10 	2005, 2008 	Windows 	Recommended - 2.1.1000.39 is the GA version included with Ingres 10
-2.1.930.x 	Ingres.Client 	2.1 	2.0, 3.0, and 3.5 	Ingres 9.3.x 	2005, 2008 	Windows 	Released - 9.3 and associated versions have entered drop support status
-2.1.920.x 	Ingres.Client 	2.1 	2.0, 3.0, and 3.5 	Ingres 2006r3 (Ingres 9.2.x) 	2005, 2008 	Windows 	Recommended
-2.0.910.x/2.0.0.x 	Ingres.Client 	2.0 	2.0, 3.0, and 3.5 	Ingres 2006r2 (Ingres 9.1.x ) 	2005 	Windows 	Released, 9.1 and associated versions have entered drop support status
-1.1.x 	Ca.Ingres.Client 	1.1 	1.1 	Ingres 2006 (9.0.4) 		Windows 	Released - NOTE: Ingres 2006r2 (9.1) will be the last Ingres release to contain the .NET Data Provider version 1.1 as future enhancements will be made only to the Ingres .NET Data Provider version 2.1.
+| Driver Version | .NET Assembly Name | .NET Assembly Version | .NET Framework Supported | Ingres DBMS Version Released With | Visual Studio Integration | Platform | Status |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| 2.1.1020.x | Ingres.Client | 2.1 | 2.0, 3.0, 3.5, and 4.0 | Ingres 10.2 | 2005, 2008, 2010, 2012, 2013 | Windows | Recommended, 2.1.1020.63 is the current GA version posted on ESD |
+| 2.1.1010.x | Ingres.Client | 2.1 | 2.0, 3.0, 3.5, and 4.0 | Ingres 10.1 | 2005, 2008, 2010 | Windows | Recommended, 2.1.1010.59 is the GA version included with Ingres 10.1 |
+| 2.1.1000.x | Ingres.Client | 2.1 | 2.0, 3.0, 3.5, and 4.0 | Ingres 10 | 2005, 2008 | Windows | Recommended - 2.1.1000.39 is the GA version included with Ingres 10 |
+| 2.1.930.x | Ingres.Client | 2.1 | 2.0, 3.0, and 3.5 | Ingres 9.3.x | 2005, 2008 | Windows | Released - 9.3 and associated versions have entered drop support status |
+| 2.1.920.x | Ingres.Client | 2.1 | 2.0, 3.0, and 3.5 | Ingres 2006r3 (Ingres 9.2.x) | 2005, 2008 | Windows | Recommended |
+| 2.0.910.x/2.0.0.x | Ingres.Client | 2 | 2.0, 3.0, and 3.5 | Ingres 2006r2 (Ingres 9.1.x ) | 2005 | Windows | Released, 9.1 and associated versions have entered drop support status |
+| 1.1.x | Ca.Ingres.Client | 1.1 | 1.1 | Ingres 2006 (9.0.4) |  | Windows | Released - NOTE: Ingres 2006r2 (9.1) will be the last Ingres release to contain the .NET Data Provider version 1.1 as future enhancements will be made only to the Ingres .NET Data Provider version 2.1. |
 
 The Driver Version is defined as the file version of the Ingres.Client.dll of the Ingres .NET Data Provider.
 
