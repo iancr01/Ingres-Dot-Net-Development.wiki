@@ -100,16 +100,19 @@ The following feature(s) became available with the Ingres .NET Data Provider 2.1
 ### Features Available in Ingres .NET Data Provider 2.1.1010.x
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.1.1010.x. Some of the features below are available with the Community version of Ingres 10.1 but most are not.
-Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
-.NET Data Provider support for Pool Check Interval and Connection Lifetime 	2.1.1010.55 	No 	No 	GA - 10.1 	Project Page
-Visual Studio 2012 Support 	2.1.1010.52 	No 	No 	GA - 10.1 	The Ingres .NET Data Provider supports an integration with Visual Studio in the VS design experience of connections, data sources, toolbox items, query designers, and wizards. This capability needs to be declared to VS through certain registry entries. An installer change adds the registry entries for VS2012 (11.0).
-Line-Oriented Comment Support 	2.1.1010.51 	No 	No 	GA - 10.1 	Project Page
-Common Table Expression (CTE) Support 	2.1.1010.49 	No 	10.1 	GA - 10.1 	Project Page
-Support Batch operations using a .NET DataAdapter 	2.1.1010.46 	10.0 	10.0 	GA - 10.1 	Project Page
-.NET Date Alias Support	2.1.1010.45 	No 	No 	GA - 10.1 	Project Page
-.NET EnlistTransaction and TransactionScope 64-bit Support	2.1.1010.43 	No 	No 	GA - 10.1	Project Page
-Connection string Identifier_Delimiter = Bracket support	2.1.1010.43 	No 	No 	GA - 10.1 	Project Page
-Visual Studio 2010 Support 	2.1.1010.39 	No 	No 	GA - 10.1, Community Preview, 10.1 b106 & later	The Ingres .NET Data Provider supports an integration with Visual Studio in the VS design experience of connections, data sources, toolbox items, query designers, and wizards. This capability needs to be declared to VS through certain registry entries. An installer change adds the registry entries for VS2010 (10.0).
+| Feature/Bug | Ingres Data Provider Version | Requires Updated DAS, Minimum DAS Version | Requires Updated Ingres DBMS Version, Minimum DBMS Version | Status | More Information |
+| -- | -- | -- | -- | -- | -- |
+| .NET Data Provider support for Pool Check Interval and Connection Lifetime | 2.1.1010.55 | No | No | GA - 10.1 | Project Page |
+| Visual Studio 2012 Support | 2.1.1010.52 | No | No | GA - 10.1 | The Ingres .NET Data Provider supports an integration with Visual Studio in the VS design experience of connections, data sources, toolbox items, query designers, and wizards. This capability needs to be declared to VS through certain registry entries. An installer change adds the registry entries for VS2012 (11.0). |
+| Line-Oriented Comment Support | 2.1.1010.51 | No | No | GA - 10.1 | Project Page  |
+| Common Table Expression (CTE) Support | 2.1.1010.49 | No | 10.1 | GA - 10.1 | Project Page |
+| Support Batch operations using a .NET DataAdapter | 2.1.1010.46 | 10 | 10 | GA - 10.1 | Project Page |
+| .NET Date Alias Support | 2.1.1010.45 | No | No | GA - 10.1 | Project Page |
+| .NET EnlistTransaction and TransactionScope 64-bit Support | 2.1.1010.43 | No | No | GA - 10.1 | Project Page |
+| Connection string Identifier_Delimiter = Bracket support | 2.1.1010.43 | No | No | GA - 10.1 | Project Page |
+| Visual Studio 2010 Support | 2.1.1010.39 | No | No | GA - 10.1, Community Preview, 10.1 b106 & later | The Ingres .NET Data Provider supports an integration with Visual Studio in the VS design experience of connections, data sources, toolbox items, query designers, and wizards. This capability needs to be declared to VS through certain registry entries. An installer change adds the registry entries for VS2010 (10.0). |
+
+supports an integration with Visual Studio in the VS design experience of connections, data sources, toolbox items, query designers, and wizards. This capability needs to be declared to VS through certain registry entries. An installer change adds the registry entries for VS2010 (10.0).
 
 
 ### Features Available in Ingres .NET Data Provider 2.1.1000.x
