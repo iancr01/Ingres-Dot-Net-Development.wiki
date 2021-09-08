@@ -76,9 +76,7 @@ Older Ingres versions can also be accessed by the .NET Data Provider but but the
 
 i.e. .NET Data Provider would communicate with Ingres 9.2 Data Access Server which in turn would communicate across Ingres Net to Ingres 2.6 DBMS.
 
-GA versions of the Ingres .NET Data Provider can be downloaded at http://esd.ingres.com/product/drivers/.Net_Data_Provider.
-
-Community Preview (pre-GA) versions of the Ingres .NET Data Provider can be downloaded at http://esd.ingres.com/product/Community_Projects/Drivers/Windows_32-Bit/.Net_Data_Provider/.
+The latest versions of the Ingres .NET Data Provider can be downloaded at https://esd.actian.com/product/drivers/.Net_Data_Provider.
 
 The Ingres .NET Data Provider continues to move forward with .NET specific features and exploitation of features added to the Ingres DBMS. This document attempts to detail what became available when.
 
