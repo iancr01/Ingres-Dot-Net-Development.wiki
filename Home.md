@@ -116,14 +116,15 @@ The following feature(s) became available with the Ingres .NET Data Provider 2.1
 ### Features Available in Ingres .NET Data Provider 2.1.1000.x
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.1.1000.33. This version is available with the GA version of Ingres 10.
-Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
-Connection string Identifier_Delimiter = Bracket support	2.1.1000.43 	No 	No 	Available as a patch for Ingres 10, will be included in Ingres 10.0.1 	Project Page
-Visual Studio 2010 integration support 	2.1.1000.39 	No 	No 	Available as a patch for Ingres 10, will be included in Ingres 10.0.1 	The Ingres .NET Data Provider supports an integration with Visual Studio in the VS design experience of connections, data sources, toolbox items, query designers, and wizards. This capability needs to be declared to VS through certain registry entries. An installer change adds the registry entries for VS2010 (10.0).
-Named Parameters in Parameterized Queries 	2.1.1000.33 	No 	No 	Community Preview, 10 b123 & later, GA Ingres 10 (b132) & later 	Project Page
-Support Positional Parameters 	2.1.1000.33 	Yes, 10 b122 and later, GA Ingres 10 (b132) 	Yes, 10 b122 and later, GA Ingres 10 (b132) 	Community Preview, 10 b123 & late, GA Ingres 10( b132) & laterr 	Project Page
-Add IngresParameterCollection.AddWithValue() method 	2.1.1000.33 	No 	No 	Community Preview, 10 b123 & later, GA Ingres 10 ( b132) & later 	Project Page
-IngresType.IngresDate 	2.1.1000.31 	Yes, 9.1 	Yes, 9.1 	Community Preview, 10 b123 & later, GA Ingres 10 (b132) & later 	Project Page
-Boolean Data Type Support 	2.1.1000.30 	Yes, 10 	Yes, 10 b119, GA Ingres 10 (b132) 	Community Preview, 10 b119 & later 	Project Page
+|	Feature/Bug	|	Ingres Data Provider Version	|	Requires Updated DAS, Minimum DAS Version	|	Requires Updated Ingres DBMS Version, Minimum DBMS Version	|	Status	|	More Information	|
+|	--	|	--	|	--	|	--	|	--	|	--	|
+|	Connection string Identifier_Delimiter = Bracket support	|	2.1.1000.43	|	No	|	No	|	Available as a patch for Ingres 10, will be included in Ingres 10.0.1	|	Project Page	|
+|	Visual Studio 2010 integration support	|	2.1.1000.39	|	No	|	No	|	Available as a patch for Ingres 10, will be included in Ingres 10.0.1	|	The Ingres .NET Data Provider supports an integration with Visual Studio in the VS design experience of connections, data sources, toolbox items, query designers, and wizards. This capability needs to be declared to VS through certain registry entries. An installer change adds the registry entries for VS2010 (10.0).	|
+|	Named Parameters in Parameterized Queries	|	2.1.1000.33	|	No	|	No	|	Community Preview, 10 b123 & later, GA Ingres 10 (b132) & later	|	Project Page	|
+|	Support Positional Parameters	|	2.1.1000.33	|	Yes, 10 b122 and later, GA Ingres 10 (b132)	|	Yes, 10 b122 and later, GA Ingres 10 (b132)	|	Community Preview, 10 b123 & late, GA Ingres 10( b132) & laterr	|	Project Page	|
+|	Add IngresParameterCollection.AddWithValue() method	|	2.1.1000.33	|	No	|	No	|	Community Preview, 10 b123 & later, GA Ingres 10 ( b132) & later	|	Project Page	|
+|	IngresType.IngresDate	|	2.1.1000.31	|	Yes, 9.1	|	Yes, 9.1	|	Community Preview, 10 b123 & later, GA Ingres 10 (b132) & later	|	Project Page	|
+|	Boolean Data Type Support	|	2.1.1000.30	|	Yes, 10	|	Yes, 10 b119, GA Ingres 10 (b132)	|	Community Preview, 10 b119 & later	|	Project Page	|
 
 
 ### Features Available in Ingres .NET Data Provider 2.1.930.24
