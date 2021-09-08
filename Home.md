@@ -1,8 +1,10 @@
+# Ingres DOT NET Development Center/Ingres DOT NET Learn
+
 This page will provide you with both the latest news on the Ingres .NET Data Provider as well as everything you need to learn about .NET Data Provider and become proficient in using it to build Ingres applications.
 
-# Contents
+## Contents
 
-1 [Overview][# Overview]
+1 [Overview][## Overview]
  2 Source Code
  3 Architecture
         3.1 .NET Configurations
@@ -27,7 +29,7 @@ This page will provide you with both the latest news on the Ingres .NET Data Pro
     9 Presentations
     10 Open Source Notes
 
-#Overview
+## Overview
 
 The Ingres .NET Data Provider offers a series of .NET types to describe the user’s data, .NET provider classes to manipulate the data, and connection pooling to efficiently manage data connections. The design and naming conventions of the Ingres .NET Data Provider’s data types, classes, properties, and methods follow the same pattern as the Microsoft .NET Data Providers. Consequently, developers who are familiar with the Microsoft providers can easily develop or convert existing code from Microsoft databases to Ingres databases.
 
@@ -36,20 +38,20 @@ All Ingres .NET Data Provider modules are written in C#, a managed .NET language
 The Ingres .NET Data Provider driver enables .NET-enabled applications to access Ingres, Enterprise Access and EDBC databases.
 
 
-# Source Code
+## Source Code
 
 The .NET Data Provider 2.0 source can be accessed here.
 
 The .NET Roles and Membership Providers source code can be accessed here.
 
-# Architecture
+## Architecture
 
-## .NET Configurations
+### .NET Configurations
 
 The Ingres .NET Data Provider is a standalone assembly. Requests from the Ingres .NET Data Provider are sent to the Ingres Data Access Server (DAS) which translates the requests into an Ingres internal format and forwards the request to the appropriate DBMS Server.
 
 
-## .NET Data Provider Classes
+### .NET Data Provider Classes
 
 The data provider provides the following classes
 Function 	Description
@@ -74,15 +76,14 @@ IngresRowUpdatedEventHandler 	represents a delegate method that handles the RowU
 IngresRowUpdatingEventArgs 	provides the information for the RowUpdating event of an IngresDataAdapter
 IngresRowUpdatingEventHandler 	represents a delegate method that handles the RowUpdating event of an IngresDataAdapter
 IngresTransaction 	represents a local, non-distributed database transaction. Each connection is associated with a transaction. This object allows manual commit or rollback control over the pending local transaction
-[edit]
-Specifications
 
-    Data Access Messaging Protocol Specification 
+## Specifications
 
-[edit]
-Ingres .NET Data Provider Feature Availability
-[edit]
-Ingres .NET Data Provider Versions
+* Data Access Messaging Protocol Specification 
+
+## Ingres .NET Data Provider Feature Availability
+
+### Ingres .NET Data Provider Versions
 
 The following table provides the list of Ingres .Net Data Provider versions. Additional information about the data provider can be found in the Ingres Connectivity Guide for the corresponding Ingres DBMS version.
 Driver Version 	.NET Assembly Name 	.NET Assembly Version 	.NET Framework Supported 	Ingres DBMS Version Released With 	Visual Studio Integration 	Platform 	Status
@@ -105,8 +106,8 @@ GA versions of the Ingres .NET Data Provider can be downloaded at http://esd.ing
 Community Preview (pre-GA) versions of the Ingres .NET Data Provider can be downloaded at http://esd.ingres.com/product/Community_Projects/Drivers/Windows_32-Bit/.Net_Data_Provider/.
 
 The Ingres .NET Data Provider continues to move forward with .NET specific features and exploitation of features added to the Ingres DBMS. This document attempts to detail what became available when.
-[edit]
-Features Available in Ingres .NET Data Provider 2.1.1020.63
+
+### Features Available in Ingres .NET Data Provider 2.1.1020.63
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.1.1020.63. This version was released on ESD.
 Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
@@ -120,8 +121,7 @@ Performance improvement in the use of parameters (Bug 127264) 	2.1.1020.57 	No 	
 Database procedure INOUT and OUT Ingresdate parameter data returned incorrectly as DateTime values with UTC timezone rather than local timezone (Bug 127051) 	2.1.1020.56 	No 	No 	GA	None
 
 
-[edit]
-Features Available in Ingres .NET Data Provider 2.1.1010.x
+### Features Available in Ingres .NET Data Provider 2.1.1010.x
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.1.1010.x. Some of the features below are available with the Community version of Ingres 10.1 but most are not.
 Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
@@ -136,8 +136,7 @@ Connection string Identifier_Delimiter = Bracket support	2.1.1010.43 	No 	No 	GA
 Visual Studio 2010 Support 	2.1.1010.39 	No 	No 	GA - 10.1, Community Preview, 10.1 b106 & later	The Ingres .NET Data Provider supports an integration with Visual Studio in the VS design experience of connections, data sources, toolbox items, query designers, and wizards. This capability needs to be declared to VS through certain registry entries. An installer change adds the registry entries for VS2010 (10.0).
 
 
-[edit]
-Features Available in Ingres .NET Data Provider 2.1.1000.x
+### Features Available in Ingres .NET Data Provider 2.1.1000.x
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.1.1000.33. This version is available with the GA version of Ingres 10.
 Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
@@ -150,8 +149,7 @@ IngresType.IngresDate 	2.1.1000.31 	Yes, 9.1 	Yes, 9.1 	Community Preview, 10 b1
 Boolean Data Type Support 	2.1.1000.30 	Yes, 10 	Yes, 10 b119, GA Ingres 10 (b132) 	Community Preview, 10 b119 & later 	Project Page
 
 
-[edit]
-Features Available in Ingres .NET Data Provider 2.1.930.24
+### Features Available in Ingres .NET Data Provider 2.1.930.24
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.1.930.24. This version was released with Ingres 9.3.0.
 Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
@@ -159,8 +157,7 @@ Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Ver
 Multiple Data Access Server (DAS) Support 	2.1.930.24 	Yes, 9.3 	No 	GA 	Master Project Page , .NET Project Page
 
 
-[edit]
-Features Available in Ingres .NET Data Provider 2.1.920.15
+### Features Available in Ingres .NET Data Provider 2.1.920.15
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.1.920.15. This version was released with Ingres 9.2.0.
 Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
@@ -169,8 +166,7 @@ Update mapping of Ingres ANSI Interval Day to Second 	2.1.920.15 	No 	No 	GA	Pro
 Capture DBMS trace information from a .NET application 	2.1.920.15 	Ingres 9.1 	Ingres 9.1 	GA 	None
 
 
-[edit]
-Features Available in Ingres .NET Data Provider 2.0.0.4
+### Features Available in Ingres .NET Data Provider 2.0.0.4
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.0.0.4. This version was released with Ingres 9.1.0. The version string was later updated to reflect the Ingres version it was distributed with so the version became 2.0.910.x.
 Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
@@ -178,16 +174,17 @@ Enhanced to support the Microsoft .NET 2.0 Framework 	2.0.0.4 	No 	No 	GA 	Proje
 Enhanced to support the Microsoft Visual Studio 2005. 	2.0.0.4 	No 	No 	GA 	Project Page Note: The new Ingres.Client assembly of Ingres 9.1 (2006 Release 2) replaces the old Ca.Ingres.Client assembly of Ingres2006. Old applications that want to use the new Ingres.Client assembly require source application changes.
 Support for ANSI Date/Time data types 	2.0.0.4 	Yes, 9.1 (2006r2) 	Yes, 9.1 (2006r2) 	GA 	Project Page
 Add Support for IPv6 	2.0.0.4	Yes, 9.1 (2006r2) 	Yes, 9.1 (2006r2) 	GA 	Project Page
-[edit]
-On-Line Documentation
+
+## On-Line Documentation
 
 The Ingres .NET Data Provider is documented in the Ingres Connectivity Guide available online at Docs. In addition, the Ingres SQL Reference Guide documents SQL Statements available with the Ingres .NET Data Provider.
-[edit]
-Articles
+
+### Articles
 
 Articles dealing with the Ingres .NET Driver and Integration with other technologies can be found at Articles
-[edit]
-Examples
+
+### Examples
+https://github.com/ActianCorp/Ingres-Dot-Net-Examples/wiki
 
 Example code for accessing Ingres generally can be found in Code Samples.
 
@@ -222,16 +219,15 @@ IngresStoredProcedures
 .NET - IngresStoredProcedures - ReturnValue 	This C# code fragment calls an Ingres stored procedure with ReturnValue, Input, and InputOutput parameters.
 .NET - IngresStoredProcedures - Global Session Temporary Table 	This C# code fragment calls an Ingres stored procedure passing a session temporary table. The code then retrieves data from the table to verify that the stored procedure executed successfully.
 .NET - IngresStoredProcedures - InfoMessageEventHandler 	This C# program accesses the MESSAGE data returned by an Ingres stored procedure. The data provider uses the IngresInfoMessageEventHandler to access the returned string and code.
-[edit]
-Presentations
+
+## Presentations
 
 Here are links to webinars that have been previously given. You can download the presentations and webinar replays. Note that replaying any of the webinars requires that you first install the WebEx ARF media player. Of course, you need Adobe Acrobat Reader for PDF files and InfoZip is a nice open source utility for handling ZIP files.
 
-    Connecting With Ingres Architecture
-    Ingres with MS .NET and C# (VIP Webinar). Do you develop in the Microsoft .NET Framework with C# programming language? You will learn the capabilities of the new .NET Framework 2.0 data adapter and take a tour of the new C# demonstration program included with Ingres 2006 Release 2. You can download the presentation (pdf) and and replay the DOWNLOAD 
+* Connecting With Ingres Architecture
+* **Ingres with MS .NET and C# (VIP Webinar)**. Do you develop in the Microsoft .NET Framework with C# programming language? You will learn the capabilities of the new .NET Framework 2.0 data adapter and take a tour of the new C# demonstration program included with Ingres 2006 Release 2. You can download the presentation (pdf) and and replay the DOWNLOAD 
 
-[edit]
-Open Source Notes
+## Open Source Notes
 
 The packaged Ingres .NET Data Provider installs the data provider binary into the Ingres directory and Global Assembly Cache (GAC), updates the Windows registry, and modifies .NET configuration files for support of all features of the Ingres .NET Data Provider. No other action is needed by application developers in order to reference and execute against the Ingres .NET Data Provider.
 
