@@ -130,28 +130,30 @@ The following feature(s) became available with the Ingres .NET Data Provider 2.1
 ### Features Available in Ingres .NET Data Provider 2.1.930.24
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.1.930.24. This version was released with Ingres 9.3.0.
-Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
-.NET EnlistTransaction and TransactionScope Support 	2.1.930.24 	No 	No 	GA	Project Page
-Multiple Data Access Server (DAS) Support 	2.1.930.24 	Yes, 9.3 	No 	GA 	Master Project Page , .NET Project Page
+| Feature/Bug | Ingres Data Provider Version | Requires Updated DAS, Minimum DAS Version | Requires Updated Ingres DBMS Version, Minimum DBMS Version | Status | More Information |
+| -- | -- | -- | -- | -- | -- |
+| .NET EnlistTransaction and TransactionScope Support | 2.1.930.24 | No | No | GA | Project Page  |
+| Multiple Data Access Server (DAS) Support | 2.1.930.24 | Yes, 9.3 | No | GA | Master Project Page , .NET Project Page |
 
 
 ### Features Available in Ingres .NET Data Provider 2.1.920.15
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.1.920.15. This version was released with Ingres 9.2.0.
-Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
-IngresConnection.ConnectionString Support for dbms_user, dbms_password, and charset 	2.1.920.15 	No 	No 	GA	Project Page
-Update mapping of Ingres ANSI Interval Day to Second 	2.1.920.15 	No 	No 	GA	Project Page
-Capture DBMS trace information from a .NET application 	2.1.920.15 	Ingres 9.1 	Ingres 9.1 	GA 	None
-
+| Feature/Bug | Ingres Data Provider Version | Requires Updated DAS, Minimum DAS Version | Requires Updated Ingres DBMS Version, Minimum DBMS Version | Status | More Information |
+| -- | -- | -- | -- | -- | -- |
+| IngresConnection.ConnectionString Support for dbms_user, dbms_password, and charset | 2.1.920.15 | No | No | GA | Project Page  |
+| Update mapping of Ingres ANSI Interval Day to Second | 2.1.920.15 | No | No | GA | Project Page  |
+| Capture DBMS trace information from a .NET application | 2.1.920.15 | Ingres 9.1 | Ingres 9.1 | GA | None |
 
 ### Features Available in Ingres .NET Data Provider 2.0.0.4
 
 The following feature(s) became available with the Ingres .NET Data Provider 2.0.0.4. This version was released with Ingres 9.1.0. The version string was later updated to reflect the Ingres version it was distributed with so the version became 2.0.910.x.
-Feature/Bug 	Ingres Data Provider Version 	Requires Updated DAS, Minimum DAS Version 	Requires Updated Ingres DBMS Version, Minimum DBMS Version 	Status 	More Information
-Enhanced to support the Microsoft .NET 2.0 Framework 	2.0.0.4 	No 	No 	GA 	Project Page Note: The new Ingres.Client assembly of Ingres 9.1 (2006 Release 2) replaces the old Ca.Ingres.Client assembly of Ingres2006. Old applications that want to use the new Ingres.Client assembly require source application changes.
-Enhanced to support the Microsoft Visual Studio 2005. 	2.0.0.4 	No 	No 	GA 	Project Page Note: The new Ingres.Client assembly of Ingres 9.1 (2006 Release 2) replaces the old Ca.Ingres.Client assembly of Ingres2006. Old applications that want to use the new Ingres.Client assembly require source application changes.
-Support for ANSI Date/Time data types 	2.0.0.4 	Yes, 9.1 (2006r2) 	Yes, 9.1 (2006r2) 	GA 	Project Page
-Add Support for IPv6 	2.0.0.4	Yes, 9.1 (2006r2) 	Yes, 9.1 (2006r2) 	GA 	Project Page
+| Feature/Bug | Ingres Data Provider Version | Requires Updated DAS, Minimum DAS Version | Requires Updated Ingres DBMS Version, Minimum DBMS Version | Status | More Information |
+| -- | -- | -- | -- | -- | -- |
+| Enhanced to support the Microsoft .NET 2.0 Framework | 2.0.0.4 | No | No | GA | Project Page Note: The new Ingres.Client assembly of Ingres 9.1 (2006 Release 2) replaces the old Ca.Ingres.Client assembly of Ingres2006. Old applications that want to use the new Ingres.Client assembly require source application changes. |
+| Enhanced to support the Microsoft Visual Studio 2005. | 2.0.0.4 | No | No | GA | Project Page Note: The new Ingres.Client assembly of Ingres 9.1 (2006 Release 2) replaces the old Ca.Ingres.Client assembly of Ingres2006. Old applications that want to use the new Ingres.Client assembly require source application changes. |
+| Support for ANSI Date/Time data types | 2.0.0.4 | Yes, 9.1 (2006r2) | Yes, 9.1 (2006r2) | GA | Project Page |
+| Add Support for IPv6 | 2.0.0.4 | Yes, 9.1 (2006r2) | Yes, 9.1 (2006r2) | GA | Project Page  |
 
 ## On-Line Documentation
 
