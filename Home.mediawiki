@@ -1,9 +1,10 @@
 This page will provide you with both the latest news on the Ingres .NET Data Provider as well as everything you need to learn about .NET Data Provider and become proficient in using it to build Ingres applications.
-Contents [hide]
 
-    1 Overview
-    2 Source Code
-    3 Architecture
+# Contents
+
+1 [Overview][# Overview]
+ 2 Source Code
+ 3 Architecture
         3.1 .NET Configurations
         3.2 .NET Data Provider Classes
     4 Specifications
@@ -26,8 +27,7 @@ Contents [hide]
     9 Presentations
     10 Open Source Notes
 
-[edit]
-Overview
+#Overview
 
 The Ingres .NET Data Provider offers a series of .NET types to describe the user’s data, .NET provider classes to manipulate the data, and connection pooling to efficiently manage data connections. The design and naming conventions of the Ingres .NET Data Provider’s data types, classes, properties, and methods follow the same pattern as the Microsoft .NET Data Providers. Consequently, developers who are familiar with the Microsoft providers can easily develop or convert existing code from Microsoft databases to Ingres databases.
 
@@ -36,22 +36,20 @@ All Ingres .NET Data Provider modules are written in C#, a managed .NET language
 The Ingres .NET Data Provider driver enables .NET-enabled applications to access Ingres, Enterprise Access and EDBC databases.
 
 
-[edit]
-Source Code
+# Source Code
 
 The .NET Data Provider 2.0 source can be accessed here.
 
 The .NET Roles and Membership Providers source code can be accessed here.
-[edit]
-Architecture
-[edit]
-.NET Configurations
+
+# Architecture
+
+## .NET Configurations
 
 The Ingres .NET Data Provider is a standalone assembly. Requests from the Ingres .NET Data Provider are sent to the Ingres Data Access Server (DAS) which translates the requests into an Ingres internal format and forwards the request to the appropriate DBMS Server.
 
 
-[edit]
-.NET Data Provider Classes
+## .NET Data Provider Classes
 
 The data provider provides the following classes
 Function 	Description
